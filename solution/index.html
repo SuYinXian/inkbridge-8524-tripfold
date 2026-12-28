@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>途分 · 日本春日漫游</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="../input/trip.js"></script>
+  <script defer src="book.js"></script>
+  <script defer src="art.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><div class="shell top">
+    <div class="brand"></div>
+    <nav aria-label="页面"></nav>
+    <div class="tools"><span id="storage"></span><button class="square" id="options" data-act="options" aria-label="账簿选项"></button></div>
+  </div></header>
+  <main class="shell" id="main"><noscript>请打开 JavaScript，离线运行此账本。</noscript></main>
+  <footer class="shell"><span>途分 &nbsp; / &nbsp; 离线旅行账本</span><span>虚构行程 · 模拟记账 · 无真实收付</span></footer>
+  <dialog aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
